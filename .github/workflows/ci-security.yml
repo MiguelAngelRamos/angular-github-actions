@@ -358,7 +358,7 @@ jobs:
         # estándar automáticamente. La misma config se reutiliza en
         # push-to-ghcr para mantener consistencia entre build y publish.
         id: meta
-        uses: docker/metadata-action@v5 # v5.7.0
+        uses: docker/metadata-action@v6 # v5.7.0
         with:
           images: ghcr.io/${{ github.repository }}
           tags: |
@@ -419,7 +419,7 @@ jobs:
         # los tres que antes generábamos a mano. El tag :latest solo
         # aparece cuando github.ref es la rama por defecto (main).
         id: meta
-        uses: docker/metadata-action@v5 # v5.7.0
+        uses: docker/metadata-action@v6 # v5.7.0
         with:
           images: ghcr.io/${{ github.repository }}
           tags: |
