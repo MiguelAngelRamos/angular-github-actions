@@ -76,14 +76,14 @@ importers:
         specifier: ^27.1.0
         version: 27.4.0
       sass:
-        specifier: ^1.99.0
-        version: 1.99.0
+        specifier: ^1.100.0
+        version: 1.100.0
       typescript:
         specifier: ~5.9.2
         version: 5.9.3
       vitest:
         specifier: 4.1.5
-        version: 4.1.5(@vitest/coverage-v8@4.1.5)(jsdom@27.4.0)(vite@7.3.2(sass@1.99.0))
+        version: 4.1.5(@vitest/coverage-v8@4.1.5)(jsdom@27.4.0)(vite@7.3.2(sass@1.100.0))
 
 packages:
 
@@ -2729,13 +2729,13 @@ packages:
   safer-buffer@2.1.2:
     resolution: {integrity: sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==}
 
-  sass@1.97.3:
-    resolution: {integrity: sha512-fDz1zJpd5GycprAbu4Q2PV/RprsRtKC/0z82z0JLgdytmcq0+ujJbJ/09bPGDxCLkKY3Np5cRAOcWiVkLXJURg==}
-    engines: {node: '>=14.0.0'}
+  sass@1.100.0:
+    resolution: {integrity: sha512-B5j0rYMlinhhOo9tjQebMVVn0TfyXAF+wB3b2ggZUuJ/is/Y+7+JGjirAMxHZ9Z3hIP98NPfamlAkBHa1lAaXQ==}
+    engines: {node: '>=20.19.0'}
     hasBin: true
 
-  sass@1.99.0:
-    resolution: {integrity: sha512-kgW13M54DUB7IsIRM5LvJkNlpH+WhMpooUcaWGFARkF1Tc82v9mIWkCbCYf+MBvpIUBSeSOTilpZjEPr2VYE6Q==}
+  sass@1.97.3:
+    resolution: {integrity: sha512-fDz1zJpd5GycprAbu4Q2PV/RprsRtKC/0z82z0JLgdytmcq0+ujJbJ/09bPGDxCLkKY3Np5cRAOcWiVkLXJURg==}
     engines: {node: '>=14.0.0'}
     hasBin: true
 
@@ -3383,7 +3383,7 @@ snapshots:
       '@babel/helper-annotate-as-pure': 7.27.3
       '@babel/helper-split-export-declaration': 7.24.7
       '@inquirer/confirm': 5.1.21
-      '@vitejs/plugin-basic-ssl': 2.1.4(vite@7.3.2(sass@1.99.0))
+      '@vitejs/plugin-basic-ssl': 2.1.4(vite@7.3.2(sass@1.100.0))
       beasties: 0.4.1
       browserslist: 4.28.2
       esbuild: 0.27.3
@@ -3411,7 +3411,7 @@ snapshots:
       '@angular/platform-browser': 21.2.11(@angular/common@21.2.11(@angular/core@21.2.11(@angular/compiler@21.2.11)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@21.2.11(@angular/compiler@21.2.11)(rxjs@7.8.2))
       lmdb: 3.5.1
       postcss: 8.5.14
-      vitest: 4.1.5(@vitest/coverage-v8@4.1.5)(jsdom@27.4.0)(vite@7.3.2(sass@1.99.0))
+      vitest: 4.1.5(@vitest/coverage-v8@4.1.5)(jsdom@27.4.0)(vite@7.3.2(sass@1.100.0))
     transitivePeerDependencies:
       - '@emnapi/core'
       - '@emnapi/runtime'
@@ -4498,9 +4498,9 @@ snapshots:
       '@typescript-eslint/types': 8.59.4
       eslint-visitor-keys: 5.0.1
 
-  '@vitejs/plugin-basic-ssl@2.1.4(vite@7.3.2(sass@1.99.0))':
+  '@vitejs/plugin-basic-ssl@2.1.4(vite@7.3.2(sass@1.100.0))':
     dependencies:
-      vite: 7.3.2(sass@1.99.0)
+      vite: 7.3.2(sass@1.100.0)
 
   '@vitest/coverage-v8@4.1.5(vitest@4.1.5)':
     dependencies:
@@ -4514,7 +4514,7 @@ snapshots:
       obug: 2.1.1
       std-env: 4.1.0
       tinyrainbow: 3.1.0
-      vitest: 4.1.5(@vitest/coverage-v8@4.1.5)(jsdom@27.4.0)(vite@7.3.2(sass@1.99.0))
+      vitest: 4.1.5(@vitest/coverage-v8@4.1.5)(jsdom@27.4.0)(vite@7.3.2(sass@1.100.0))
 
   '@vitest/expect@4.1.5':
     dependencies:
@@ -4525,13 +4525,13 @@ snapshots:
       chai: 6.2.2
       tinyrainbow: 3.1.0
 
-  '@vitest/mocker@4.1.5(vite@7.3.2(sass@1.99.0))':
+  '@vitest/mocker@4.1.5(vite@7.3.2(sass@1.100.0))':
     dependencies:
       '@vitest/spy': 4.1.5
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 7.3.2(sass@1.99.0)
+      vite: 7.3.2(sass@1.100.0)
 
   '@vitest/pretty-format@4.1.5':
     dependencies:
@@ -5858,15 +5858,15 @@ snapshots:
 
   safer-buffer@2.1.2: {}
 
-  sass@1.97.3:
+  sass@1.100.0:
     dependencies:
-      chokidar: 4.0.3
+      chokidar: 5.0.0
       immutable: 5.1.5
       source-map-js: 1.2.1
     optionalDependencies:
       '@parcel/watcher': 2.5.6
 
-  sass@1.99.0:
+  sass@1.97.3:
     dependencies:
       chokidar: 4.0.3
       immutable: 5.1.5
@@ -6134,6 +6134,18 @@ snapshots:
 
   vary@1.1.2: {}
 
+  vite@7.3.2(sass@1.100.0):
+    dependencies:
+      esbuild: 0.27.3
+      fdir: 6.5.0(picomatch@4.0.4)
+      picomatch: 4.0.4
+      postcss: 8.5.14
+      rollup: 4.60.3
+      tinyglobby: 0.2.15
+    optionalDependencies:
+      fsevents: 2.3.3
+      sass: 1.100.0
+
   vite@7.3.2(sass@1.97.3):
     dependencies:
       esbuild: 0.27.3
@@ -6146,22 +6158,10 @@ snapshots:
       fsevents: 2.3.3
       sass: 1.97.3
 
-  vite@7.3.2(sass@1.99.0):
-    dependencies:
-      esbuild: 0.27.3
-      fdir: 6.5.0(picomatch@4.0.4)
-      picomatch: 4.0.4
-      postcss: 8.5.14
-      rollup: 4.60.3
-      tinyglobby: 0.2.15
-    optionalDependencies:
-      fsevents: 2.3.3
-      sass: 1.99.0
-
-  vitest@4.1.5(@vitest/coverage-v8@4.1.5)(jsdom@27.4.0)(vite@7.3.2(sass@1.99.0)):
+  vitest@4.1.5(@vitest/coverage-v8@4.1.5)(jsdom@27.4.0)(vite@7.3.2(sass@1.100.0)):
     dependencies:
       '@vitest/expect': 4.1.5
-      '@vitest/mocker': 4.1.5(vite@7.3.2(sass@1.99.0))
+      '@vitest/mocker': 4.1.5(vite@7.3.2(sass@1.100.0))
       '@vitest/pretty-format': 4.1.5
       '@vitest/runner': 4.1.5
       '@vitest/snapshot': 4.1.5
@@ -6178,7 +6178,7 @@ snapshots:
       tinyexec: 1.1.2
       tinyglobby: 0.2.16
       tinyrainbow: 3.1.0
-      vite: 7.3.2(sass@1.99.0)
+      vite: 7.3.2(sass@1.100.0)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@vitest/coverage-v8': 4.1.5(vitest@4.1.5)
